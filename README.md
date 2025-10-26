@@ -1,36 +1,170 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ByJace - Luxe Pruiken E-commerce Website
 
-## Getting Started
+Een moderne, Nederlandse e-commerce website voor luxe pruiken van echt haar. Gebouwd met Next.js, TypeScript en Tailwind CSS.
 
-First, run the development server:
+## 🌟 Features
+
+- **Modern Design**: Luxe champagne/nude kleurenpalet met zachte schaduwen en afgeronde hoeken
+- **Volledig Responsive**: Optimaal op alle apparaten
+- **SEO Geoptimaliseerd**: next-seo en next-sitemap voor optimale vindbaarheid
+- **Smooth Animaties**: Framer Motion voor vloeiende overgangen
+- **Nederlandse Content**: Volledig in het Nederlands met SEO-vriendelijke content
+
+## 🎨 Design
+
+### Kleurenpalet
+- **Primair (Champagne Beige)**: `#E5C7A1`
+- **Secundair (Donkerbruin)**: `#3B2E2A`
+- **Achtergrond (Ivoorwit)**: `#FAF7F2`
+- **Accent (Roségoud)**: `#D9A79C`
+
+### Typografie
+- **Koppen**: Playfair Display
+- **Tekst**: Inter
+
+## 📁 Sitemap
+
+```
+├── Home (/)
+├── Winkel (/winkel)
+│   ├── Kant-en-klaar (/winkel/kant-en-klaar)
+│   ├── Op maat gemaakt (/winkel/op-maat-gemaakt)
+│   └── Accessoires (/winkel/accessoires)
+├── Inspiratie (/inspiratie)
+├── Informatie (/informatie)
+├── Over ons (/over-ons)
+├── Contact (/contact)
+└── Verzending & Retour (/verzending-retour)
+```
+
+## 🚀 Getting Started
+
+### Installatie
+
+```bash
+npm install
+```
+
+### Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in je browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build voor Productie
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## 📦 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework**: Next.js 15.5.6
+- **Styling**: Tailwind CSS 4
+- **Animaties**: Framer Motion
+- **SEO**: next-seo + next-sitemap
+- **TypeScript**: Voor type safety
+- **Fonts**: Google Fonts (Playfair Display, Inter)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔧 Project Structuur
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/
+│   ├── layout.tsx          # Root layout met header/footer
+│   ├── page.tsx            # Homepage
+│   ├── globals.css         # Global styles
+│   ├── sitemap.ts          # Dynamic sitemap
+│   ├── robots.ts           # Robots.txt
+│   ├── winkel/             # Shop pages
+│   ├── inspiratie/         # Inspiration page
+│   ├── over-ons/           # About page
+│   ├── contact/            # Contact page
+│   └── verzending-retour/  # Shipping & Returns
+└── components/
+    ├── Header.tsx          # Navigation header
+    └── Footer.tsx          # Site footer
+```
 
-## Deploy on Vercel
+## 🌐 SEO
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Automatische Sitemap**: Gegenereerd via next-sitemap
+- **Meta Tags**: Geoptimaliseerd voor elke pagina
+- **Open Graph**: Social media previews
+- **Structured Data**: JSON-LD schemas (klaar voor implementatie)
+- **Nederlandse Keywords**: Geoptimaliseerd voor Nederlandse zoektermen
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📱 Deployment
+
+Deze website is geoptimaliseerd voor deployment op Vercel:
+
+```bash
+# Deploy naar Vercel
+npm run build
+```
+
+De sitemap wordt automatisch gegenereerd na elke build via het `postbuild` script.
+
+## 🎯 Features per Pagina
+
+### Homepage
+- Hero sectie met CTA buttons
+- Features sectie (4 USPs)
+- Uitgelichte producten grid
+- Call-to-action sectie
+
+### Winkel Pagina's
+- Product filtering
+- Product cards met ratings
+- Responsive grid layout
+- "Nieuw" badges
+- Voorraad indicatie
+
+### Custom Service Pagina
+- Service vergelijking
+- 5-stappen proces visualisatie
+- Populaire service highlighting
+
+### Over Ons
+- Bedrijfsverhaal
+- Team sectie
+- Waarden showcase
+- Bedrijfsstatistieken
+
+### Contact
+- Contactformulier
+- Contactgegevens cards
+- Showroom informatie
+
+### Inspiratie
+- Lookbook grid
+- Klantenfoto's
+- Trends & tips sectie
+
+## 🎨 Customization
+
+### Kleuren aanpassen
+Bewerk `tailwind.config.js`:
+
+```javascript
+colors: {
+  primary: '#E5C7A1',
+  secondary: '#3B2E2A',
+  background: '#FAF7F2',
+  accent: '#D9A79C',
+}
+```
+
+### Fonts aanpassen
+Bewerk de Google Fonts import in `src/app/globals.css`
+
+## 📄 License
+
+© 2025 ByJace. Alle rechten voorbehouden.
+
+## 🤝 Support
+
+Voor vragen of support, neem contact op via info@byjace.nl
